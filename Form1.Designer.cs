@@ -1,4 +1,4 @@
-﻿namespace WindowsFormsApp1
+﻿namespace RAMOS_BSIT201NS_LABACT1_FINALS
 {
     partial class Form1
     {

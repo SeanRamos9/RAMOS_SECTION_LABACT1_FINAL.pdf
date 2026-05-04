@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace WindowsFormsApp1
+namespace RAMOS_BSIT201NS_LABACT1_FINALS
 {
     internal static class Program
     {
@@ -16,7 +16,7 @@ namespace WindowsFormsApp1
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            Application.Run(new RAMOS_BSIT201NS_LABACT1_FINALS.Form1());
         }
     }
 }

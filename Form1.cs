@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace WindowsFormsApp1
+namespace RAMOS_BSIT201NS_LABACT1_FINALS
 {
     public partial class Form1 : Form
     {
